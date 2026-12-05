@@ -17,7 +17,10 @@ look-n-inside/
 ├─ api/inquiry.js        # POST /api/inquiry → Supabase insert
 ├─ supabase_schema.sql   # 테이블·RLS·권한
 ├─ vercel.json           # 캐시·보안 헤더
-├─ assets/portrait.png   # 프로필 사진
+├─ assets/
+│  ├─ portrait.png       # 프로필 사진 (Threads)
+│  ├─ book-cover.png     # 『아로마테라피 첫 걸음』 표지 (교보문고)
+│  └─ og.png             # 공유 카드 1200×630
 └─ README.md
 ```
 
@@ -85,8 +88,17 @@ API까지 로컬에서 보려면 `vercel dev`.
 | 프로그램 카드 | `index.html` `<section id="programs">` |
 | 색·타이포 | `styles.css` 최상단 `:root` 변수 |
 | 도서 링크 | `index.html` `<section id="book">` 의 교보문고 URL |
+| 공유 카드 이미지 | `assets/og.png` (1200×630) · `index.html` 의 `og:image` |
 
-## 6. 운영 메모
+## 6. 배포 후 할 일
+
+1. `index.html` 의 `og:image` 를 배포 주소의 절대 URL 로 바꾼다
+   (`https://<도메인>/assets/og.png`) — 상대 경로는 일부 공유 미리보기에서 무시된다.
+2. Threads 프로필 링크를 배포 주소로 바꾸고, 링크 문구를 "강의·교구 문의"로 지정한다.
+3. Supabase `inquiries` 테이블에 테스트 1건을 넣어 실제 저장을 확인한다.
+4. Vercel → Settings → Environment Variables 에 두 값을 넣은 뒤 Redeploy 한다.
+
+## 7. 운영 메모
 
 - 실적 수치는 2026-12-02 캘린더 집계(235회·104개 기관) 기준이다. 연말에 한 번 갱신한다.
 - 문의 폼은 개인정보 수집 동의 체크를 받고, 수집 목적·파기 문구를 함께 표시한다.
