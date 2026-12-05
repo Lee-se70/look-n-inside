@@ -154,7 +154,7 @@
   var fields = {
     name: form.querySelector('#name'),
     organization: form.querySelector('#organization'),
-    contact: form.querySelector('#contact'),
+    contact: form.querySelector('#contactInfo'),
     type: form.querySelector('#type'),
     message: form.querySelector('#message'),
     consent: form.querySelector('#consent')
