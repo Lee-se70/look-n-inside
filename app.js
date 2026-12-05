@@ -147,6 +147,7 @@
   var TYPE_LABEL = {
     lecture: '강의 · 출강',
     consulting: '퍼스널컬러 컨설팅',
+    certification: '자격증 과정',
     kit: '진단지 · 드레이프 교구',
     etc: '그 외'
   };

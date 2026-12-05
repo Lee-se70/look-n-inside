@@ -12,7 +12,7 @@
 
 'use strict';
 
-var ALLOWED_TYPES = ['lecture', 'consulting', 'kit', 'etc'];
+var ALLOWED_TYPES = ['lecture', 'consulting', 'certification', 'kit', 'etc'];
 var LIMITS = { name: 40, organization: 80, contact: 100, message: 2000 };
 
 function clean(value, max) {

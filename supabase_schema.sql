@@ -12,7 +12,7 @@ create table if not exists public.inquiries (
   organization  text,
   contact       text        not null,
   inquiry_type  text        not null default 'etc'
-                check (inquiry_type in ('lecture', 'consulting', 'kit', 'etc')),
+                check (inquiry_type in ('lecture', 'consulting', 'certification', 'kit', 'etc')),
   message       text        not null,
   source        text        not null default 'look-n-inside',
   user_agent    text,
@@ -42,7 +42,7 @@ create policy "anon can insert inquiries"
     length(name) between 1 and 40
     and length(contact) between 1 and 100
     and length(message) between 1 and 2000
-    and inquiry_type in ('lecture', 'consulting', 'kit', 'etc')
+    and inquiry_type in ('lecture', 'consulting', 'certification', 'kit', 'etc')
   );
 
 -- (선택) service_role 은 테이블 소유자 권한으로 모든 작업 가능.
