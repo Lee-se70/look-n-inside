@@ -759,6 +759,7 @@ ul,ol{padding:0;list-style:none}
   margin-top:1px;
 }
 .cert-notice p:last-child{font-size:.78rem;line-height:1.85;color:var(--ink-soft)}
+.cert-notice p b{color:var(--plum-d);font-weight:600}
 
 .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.8vw,18px)}
 .cert{
@@ -796,8 +797,32 @@ ul,ol{padding:0;list-style:none}
   text-transform:uppercase;color:var(--ink-mute);padding-top:2px;
 }
 .cmeta dd{font-size:.72rem;color:var(--ink-soft);line-height:1.6}
+
+/* 과정 1·2 수강료 블록 */
+.copt{margin-top:14px;border-top:1px solid var(--line)}
+.copt li{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:14px;
+  padding:11px 0;border-bottom:1px solid var(--line-soft);
+}
+.copt .on{
+  font-size:.72rem;font-weight:600;color:var(--plum-d);
+  letter-spacing:-.01em;line-height:1.5;
+}
+.copt .on em{
+  display:block;margin-top:4px;
+  font-style:normal;font-weight:400;font-size:.68rem;letter-spacing:0;
+  color:var(--ink-soft);
+}
+.copt .pr{
+  flex:none;font-family:var(--disp);font-size:1.34rem;line-height:1;
+  color:var(--plum-d);white-space:nowrap;
+}
+.copt .pr small{
+  font-family:var(--sans);font-size:.58rem;color:var(--ink-mute);
+  margin-left:3px;letter-spacing:.02em;
+}
 .cfoot{
-  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
   border-top:1px solid var(--line);
   margin-top:16px;padding:12px 0 14px;
   font-family:var(--mono);font-size:.54rem;letter-spacing:.1em;
@@ -805,6 +830,15 @@ ul,ol{padding:0;list-style:none}
 }
 .cfoot a{color:var(--plum);border-bottom:1px solid #C3A9A6;letter-spacing:.1em}
 .cfoot a:hover{color:var(--gold);border-color:var(--gold)}
+.cfoot .apply{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--plum-d);color:#FBF6F1;border:0;border-radius:2px;
+  padding:10px 15px;letter-spacing:.12em;
+  transition:background .35s var(--ease),transform .35s var(--ease);
+}
+.cfoot .apply:hover{background:#4A3040;color:#FBF6F1;transform:translateY(-1px)}
+.cfoot .apply i{font-style:normal;opacity:.65;letter-spacing:0;transition:transform .35s var(--ease)}
+.cfoot .apply:hover i{transform:translateX(3px)}
 
 .cert-cta{
   margin-top:clamp(20px,2.6vw,28px);
